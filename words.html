@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заблокированные слова</title>
+  <link rel="stylesheet" href="words.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div>
+        <p class="eyebrow">ФИЛЬТР КОММЕНТАРИЕВ</p>
+        <h1>Заблокированные слова</h1>
+        <p class="description">Комментарии с этими словами будут закрываться чёрной плашкой.</p>
+        <div class="credits">
+          <span class="credits-author">Автор: @Zedsussy</span>
+          <p>Код написан нейросетью и в основном создавался для использования автором</p>
+        </div>
+      </div>
+      <button class="close-button" id="close" type="button" aria-label="Закрыть окно">×</button>
+    </header>
+
+    <section class="entry-section" aria-label="Добавление слова">
+      <label for="word-input">Добавить слово или фразу</label>
+      <div class="entry-row">
+        <input id="word-input" type="text" maxlength="120" autocomplete="off" placeholder="Введите слово и нажмите Enter" disabled>
+        <button id="add" class="add-button" type="button" disabled>Добавить</button>
+      </div>
+      <p class="hint">Регистр не учитывается. Для удаления нажмите × рядом со словом.</p>
+    </section>
+
+    <section class="list-section" aria-live="polite">
+      <div class="list-heading">
+        <h2>Ваш список</h2>
+        <span id="count" class="count">0</span>
+      </div>
+      <div id="word-list" class="word-list">
+        <p class="empty-state" id="empty">Загружаем список…</p>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span id="status" class="status">Подключение…</span>
+      <span class="saved-note">Список сохраняется автоматически</span>
+    </footer>
+  </main>
+  <script src="words.js"></script>
+</body>
+</html>

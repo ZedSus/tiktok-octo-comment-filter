@@ -1,0 +1,34 @@
+{
+  "id": "app.octo.comment-filter",
+  "name": "Фильтр комментариев",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "minAppVersion": "2.5.1",
+  "description": "Скрывает комментарии с выбранными словами и позволяет раскрывать их по кнопке. Автор: @Zedsussy. Код написан нейросетью и в основном создавался для использования автором.",
+  "author": "@Zedsussy",
+  "license": "MIT",
+  "main": "index.js",
+  "permissions": [
+    "page:script",
+    "ui:window"
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "type": "boolean",
+      "title": "Фильтр включён",
+      "description": "Автоматически скрывать комментарии с заблокированными словами.",
+      "default": true
+    },
+    {
+      "key": "manage_words",
+      "type": "action",
+      "title": "Управление заблокированными словами",
+      "description": "Открыть список слов: добавление, просмотр и удаление."
+    }
+  ],
+  "changelog": "Версия 1.0.0: добавлены ссылки на публичный GitHub-репозиторий в source и homepage. Функциональность фильтра, авторство и лицензия MIT сохранены.",
+  "source": "https://github.com/ZedSus/tiktok-octo-comment-filter",
+  "homepage": "https://github.com/ZedSus/tiktok-octo-comment-filter",
+  "icon": "icon.png"
+}

@@ -1,0 +1,245 @@
+:root {
+  color-scheme: dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #17151d;
+  color: #f5f2fa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #17151d;
+}
+
+button, input { font: inherit; }
+
+.app {
+  width: min(100%, 620px);
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #a99bbf;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .13em;
+}
+
+h1 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 720;
+}
+
+.description {
+  max-width: 430px;
+  margin: 9px 0 0;
+  color: #b6afc0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.credits {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 9px;
+  color: #8e8799;
+  font-size: 10px;
+  line-height: 1.4;
+}
+
+.credits-author {
+  color: #b9a9e5;
+  font-weight: 650;
+}
+
+.credits p { margin: 0; }
+
+.close-button {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border: 0;
+  border-radius: 10px;
+  background: #292631;
+  color: #e8e2f0;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.close-button:hover { background: #373341; }
+
+.entry-section, .list-section {
+  padding: 17px;
+  border: 1px solid #35313d;
+  border-radius: 15px;
+  background: #201d27;
+}
+
+.entry-section label {
+  display: block;
+  margin-bottom: 10px;
+  color: #e9e4ef;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.entry-row {
+  display: flex;
+  gap: 9px;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #484252;
+  border-radius: 9px;
+  outline: none;
+  background: #15131a;
+  color: #fff;
+  font-size: 13px;
+}
+
+input:focus { border-color: #9c8bd6; box-shadow: 0 0 0 2px rgba(156,139,214,.15); }
+input::placeholder { color: #898292; }
+input:disabled { opacity: .6; }
+
+.add-button {
+  min-width: 92px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 9px;
+  background: #8c78c8;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.add-button:hover:not(:disabled) { background: #a08cdd; }
+.add-button:disabled { opacity: .5; cursor: default; }
+
+.hint {
+  margin: 9px 0 0;
+  color: #968fa1;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+h2 {
+  margin: 0;
+  color: #e9e4ef;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.count {
+  min-width: 24px;
+  padding: 3px 7px;
+  border-radius: 20px;
+  background: #35303f;
+  color: #d7ccef;
+  text-align: center;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.word-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+  min-height: 38px;
+}
+
+.word-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 32px;
+  padding: 4px 5px 4px 11px;
+  border: 1px solid #494252;
+  border-radius: 9px;
+  background: #2b2733;
+  color: #f2edf8;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.word-chip-text { min-width: 0; }
+
+.remove-button {
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #bcb3c9;
+  font-size: 18px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.remove-button:hover { background: #514853; color: #fff; }
+
+.empty-state {
+  width: 100%;
+  margin: 0;
+  padding: 12px 0;
+  color: #938b9e;
+  font-size: 12px;
+  text-align: center;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  color: #8e8799;
+  font-size: 10px;
+}
+
+.status { color: #b9a9e5; }
+.status.error { color: #ff9a9a; }
+.saved-note { text-align: right; }
+
+@media (max-width: 430px) {
+  .app { padding: 18px; }
+  .entry-row { flex-direction: column; }
+  .add-button { height: 40px; }
+  .footer { align-items: flex-start; flex-direction: column; }
+  .saved-note { text-align: left; }
+}
